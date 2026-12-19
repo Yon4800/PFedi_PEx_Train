@@ -57,3 +57,5 @@
 20. 113系横須賀線(レブチューン)<br><img width="200px" src="/image/pfs19.jpg" />
 21. 京王5000系(烈風モーター改)<br><img width="200px" src="/image/pfs20.jpg" />
 22. 京急2000形(パワーダッシュモーター)<br><img width="200px" src="/image/pfs21.jpg" />
+23. DD51<br><img width="200px" src="https://github.com/user-attachments/assets/c4ecc507-8f5d-4439-816a-cb650a34b500" />
+24. レッドベア<br><img width="200px" src="https://github.com/user-attachments/assets/25125ab2-9cb1-4059-a4c9-fba1d6f499ce" />
